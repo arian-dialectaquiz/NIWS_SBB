@@ -5,7 +5,6 @@ Every quantity of Figure 1 (the storm, the wind forcing and the shelf), from
 surface_v3.nc written by extract_surface_v3.py. Nothing is plotted here.
 fig01_plot.py draws from fig01_data.nc alone.
 
-Panels served (plan.md, Section 3, Figure 1)
 
     a  bathymetry, isobaths, landmarks, stations, sector dividers, the track
        with its 6-hourly fixes, grid outlines for the inset
@@ -18,14 +17,7 @@ Panels served (plan.md, Section 3, Figure 1)
 
 Numbers for the text go to fig01_report.txt and fig01_stats.json.
 
-Conventions (identical to v2)
-    * velocity at a station from the two u faces and the two v faces of the
-      rho point, then rotated to east and north with the grid angle
-    * stress in N m-2 (scaled in the surface file)
-    * near-inertial band [0.8 f, 1.2 f] with the local f, Lanczos filters of
-      common_v3.py, phase average over one local inertial period
-    * demodulation at +f (anticlockwise rotation, the inertial sense of the
-      Southern Hemisphere in the rotary convention of v2) and at +1 cpd
+
 
     python fig01_compute.py
 """
