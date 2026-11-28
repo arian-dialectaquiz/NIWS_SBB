@@ -38,8 +38,6 @@ the Pi_H and Pi_V extrema, F, Sigma_z and cos(theta_eff) at the Pi_V extremum)
 is written as fig05/table3_vertical.tex, and the share of each window's Pi_V
 above and below the sector-mean mixed layer goes to the report.
 
-    nohup python -u fig05_compute.py > fig05/log_fig05.txt 2>&1 &     # about 4 h
-    nohup python -u fig05_compute.py --stride 2 > fig05/log_fig05.txt 2>&1 &   # about 1 h
 """
 
 import argparse
