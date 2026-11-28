@@ -15,7 +15,6 @@ Variants (name, band in f, phase average in inertial periods):
     wide      [0.8, 1.4]   1      admits the blue-shifted forced response
     long_pa   [0.8, 1.2]   2
 
-    nohup python -u fig03_piv_check.py --stride 3 > fig03/log_piv_check.txt 2>&1 &
 """
 
 import argparse
