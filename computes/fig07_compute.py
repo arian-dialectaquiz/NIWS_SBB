@@ -19,8 +19,6 @@ Question 4). Two sources.
 The decay is fitted as K = K_peak exp(-(t - t_peak) / tau) by least squares
 on log K, from the peak day through the end of T3 and separately through T4,
 and the e-folding of each fit is reported.
-
-    nohup python -u fig07_compute.py --stride 3 > fig07/log_fig07.txt 2>&1 &   # about 1.5 h
 """
 
 import argparse
