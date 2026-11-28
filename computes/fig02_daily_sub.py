@@ -11,7 +11,6 @@ reads either.
 
 Writes fig02/fig02_daily_sub.nc.
 
-    nohup python -u fig02_daily_sub.py --stride 2 --tstep 3 > fig02/log_daily_sub.txt 2>&1 &
 """
 
 import argparse
