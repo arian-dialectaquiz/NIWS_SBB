@@ -22,7 +22,6 @@ machine (7 GB), --levels 2 to keep every second level (half of that).
 
 Writes decomp/decomp_check.nc, decomp/decomp_check_report.txt and decomp/table1_decomp.tex.
 
-    nohup python -u decomp_check.py --stride 4 > log_decomp.txt 2>&1 &
 """
 
 import argparse
