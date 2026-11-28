@@ -17,7 +17,6 @@ deformation work, the deformation and divergence works themselves at this
 resolution and their ratio to the full-resolution values of fig03_stats.json,
 and the effective alignment cos[2(phi_w - phi_s)] = -PiHdef / (rho0 M Sigma).
 
-    nohup python -u fig03_anisotropy.py --stride 3 > fig03/log_anisotropy.txt 2>&1 &
 """
 
 import argparse
