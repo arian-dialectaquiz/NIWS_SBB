@@ -29,14 +29,6 @@ Subinertial budget (Equation lfke), sinks and sources of Kbar = 0.5 |ubar_h|^2
     div_ws   div_h of int ubar_h . <u' u'> dz, the wave-stress work (comment 50)
     R_b      tend_b + div_ws - W_S + Pi + drag_b (holds the advective and pressure
              transports of Kbar, the mean conversion and the closure dissipation)
-
-Also written: daily sector series of int Kbar dz and of W_NI, the window maps
-of the transports for panels (e) and (f), alpha_Pi per sector and stage with
-moving-block bootstrap intervals (unresolved where the T2 injection is below
-three times the T1 injection), and Table 4 for the South sector.
-
-    nohup python -u fig06_compute.py --stride 2 > fig06/log_fig06.txt 2>&1 &   # about 4 h
-    nohup python -u fig06_compute.py > fig06/log_fig06.txt 2>&1 &              # stride 1, about 15 h
 """
 
 import argparse
