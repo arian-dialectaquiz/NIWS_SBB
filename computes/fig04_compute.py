@@ -22,8 +22,6 @@ report (M / K, the alignment) beside the strain-forced value Sigma / 2|f|.
 
 Also written for panel (d): the T3 exchange, subinertial velocity and zeta / f
 over the zoom box of the southern slope.
-
-    python fig04_compute.py            # a few minutes
 """
 
 import argparse
