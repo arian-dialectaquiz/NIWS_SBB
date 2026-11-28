@@ -21,13 +21,7 @@ The deformation and divergence works are the two terms of the polar form, which
 in the component form are the deviatoric part and the trace part of the stress
 contracted with the strain and the divergence.
 
-Written: window maps (T1 to T4) and daily maps of Pi_H, Pi_V, the deformation
-work and the divergence work, the sector series, the window means per sector
-(Table 2), the reversal day of the South sector with its lag after landfall in
-local inertial periods, and the e-folding of the T2 drain.
 
-    nohup python -u fig03_compute.py > fig03/log_fig03.txt 2>&1 &
-    python fig03_compute.py --stride 2 --eta-chunk 32      # half-resolution trial
 """
 
 import argparse
